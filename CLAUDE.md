@@ -27,7 +27,7 @@ site/                 # Thư mục được deploy bởi GitHub Actions
 - **Cách viết**: ngắn gọn, bám theo JD. Bullet theo công thức *Động từ + việc làm + kết quả có số*, mỗi dự án tối đa 4 bullet (riêng NN Life Japan có 6, chủ dự án đã duyệt, gồm cả câu "Proficient in designing and modifying online screens and batch processing"). SSD = Software Specifications Document.
 
 ## Dữ kiện chính
-- DXC Technology Vietnam, COBOL Developer, 04/2023 – nay. Fresher training 10/2022 – 01/2023. Tổng cộng khoảng 4 năm.
+- DXC Technology Vietnam, COBOL Developer, 04/2023 – nay. Trên CV ghi "3+ years" (đổi thành "4 years" từ 04/2027). Fresher training 10/2022 – 01/2023: chủ dự án đã yêu cầu bỏ khỏi CV.
 - Dự án NN Life Japan, hệ thống Life/J: 08/2023 – nay, team 39 người. Coding, thiết kế và thực hiện unit test.
 - Dự án BIDV MetLife Vietnam, sản phẩm bảo hiểm mới: 04/2023 – 08/2023, team 17 người. Support UAT.
 - Chứng chỉ: Claude Certified Developer - Foundations (cấp 16/11/2026, hết hạn 16/11/2027); Claude Certified Associate - Foundations (cấp 25/11/2026, hết hạn 25/11/2027); Microsoft Certified: Azure AI Engineer Associate (AI-102, cấp 30/06/2025, hết hạn 01/07/2027).
@@ -42,7 +42,7 @@ site/                 # Thư mục được deploy bởi GitHub Actions
 - Không dùng framework, không có bước build, không dùng thư viện JS. Phụ thuộc bên ngoài duy nhất là Google Fonts (Inter, JetBrains Mono).
 - **Màu sắc**: chỉ dùng biến CSS trên `:root`. Dark mode được định nghĩa ở hai chỗ, phải sửa đồng thời: `@media (prefers-color-scheme: dark) :root:not([data-theme="light"])` và `:root[data-theme="dark"]`. Có một màu nhấn duy nhất (`--accent`).
 - **Icon**: dùng sprite `<symbol id="i-*">` ở đầu `<body>`, gọi bằng `<svg class="i"><use href="#i-name"/></svg>`. Muốn thêm icon thì thêm `<symbol>` (path kiểu Lucide, stroke).
-- **Thêm section mới**: `<section id="..." class="section">` + `<h2><span class="num">NN</span>Title</h2>`, đánh lại số thứ tự 01–07, rồi thêm link vào `#navLinks` (active nav tự chạy nhờ IntersectionObserver).
+- **Thêm section mới**: `<section id="..." class="section">` + `<h2><span class="num">NN</span>Title</h2>`, đánh lại số thứ tự 01–08, rồi thêm link vào `#navLinks` (active nav tự chạy nhờ IntersectionObserver).
 - **Skills**: chip `chip--key` (màu xanh) dành cho kỹ năng khớp với JD; chip thường cho các kỹ năng còn lại.
 - **Responsive**: mobile-first, gutter 16px. Breakpoint 640px cho grid; dưới 720px menu chuyển sang dạng thu gọn. Không được có thanh cuộn ngang.
 - **Print** (`@media print` cuối `styles.css`): nút "Download CV" gọi `window.print()`. Khi thêm phần tử chỉ để trang trí, nhớ ẩn nó trong print. Class `.print-only` chỉ hiện khi in. Bản in phải gọn trong **đúng 1 trang A4** (còn dư chưa tới 1 dòng, nên thêm nội dung thì phải xuất PDF kiểm tra lại). Khi in ẩn các phần lặp: câu pitch ở hero, section AI, Contact, tag dự án, link Certificate (PDF), số thứ tự section. Giữ `@page { margin: 0 }` để trình duyệt không in ngày giờ/tiêu đề/URL; lề trang nằm ở padding của `.wrap` với `box-decoration-break: clone`. Khối mới trong print phải có `break-inside: avoid`. Không dùng grid/flex cho danh sách nhiều dòng khi in, vì trình duyệt sẽ cắt ngang chữ ở chỗ chuyển trang.

@@ -22,14 +22,15 @@ grep -rn "\[X\]\|_URL\]\|GITHUB_USERNAME" site/
 
 Thứ tự các phần được sắp theo cách recruiter đọc lướt (thường chỉ khoảng 6–10 giây):
 
-1. **Hero**: tên, vị trí, một câu nêu giá trị, nút Email / LinkedIn / Download CV, và 3 con số nhanh (4 năm · 2 công ty bảo hiểm · AI-102). Recruiter đọc phần này đầu tiên.
+1. **Hero**: tên, vị trí, một câu nêu giá trị, nút Email / LinkedIn / Download CV, và 3 con số nhanh (3+ năm · 2 công ty bảo hiểm · AI-102). Recruiter đọc phần này đầu tiên.
 2. **About**: 2 đoạn ngắn, chứa sẵn các từ khóa của JD (SMART/400, LifeAsia, BO, DB2, SDLC).
 3. **Skills**: chia nhóm theo thứ tự trong JD. Các chip màu xanh là kỹ năng JD yêu cầu, để recruiter so khớp ngay bằng mắt.
 4. **Experience**: timeline, mỗi dự án là một card gồm bối cảnh, thành tựu và tech tag. Các dự án đã được trình bày dạng case study ngay trong phần này, nên không làm thêm phần "Featured Projects" riêng để khỏi lặp nội dung.
-5. **AI-assisted development**: điểm khác biệt của bạn so với các ứng viên COBOL khác.
-6. **Certification**: kèm link PDF và link xác thực.
-7. **Education**: để ngắn, đặt cuối vì kinh nghiệm quan trọng hơn bằng cấp.
-8. **Contact**.
+5. **Ways of working**: 3 dòng kỹ năng mềm, mỗi dòng có dẫn chứng từ dự án.
+6. **AI-assisted development**: điểm khác biệt của bạn so với các ứng viên COBOL khác.
+7. **Certification**: kèm link PDF và link xác thực.
+8. **Education**: để ngắn, đặt cuối vì kinh nghiệm quan trọng hơn bằng cấp.
+9. **Contact**.
 
 **Cách viết**
 - Mỗi bullet theo công thức **Động từ mạnh + việc đã làm + kết quả có số** (Developed / Designed / Resolved / Reduced...).

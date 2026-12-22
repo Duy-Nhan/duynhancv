@@ -8,7 +8,7 @@ Ho Chi Minh City, Vietnam · +84 854 664 885 · nhduynhan@gmail.com · [LinkedIn
 
 ## Summary
 
-COBOL Developer with 4 years at DXC Technology Vietnam building and maintaining life insurance core systems on IBM i (AS/400) with DXC SMART/400, LifeAsia, Business Object (BO) and DB2, for BIDV MetLife Vietnam and NN Life Japan. Worked across the full SDLC, from design and coding through unit testing, UAT support and deployment. I use Claude Code and Microsoft Copilot to analyze legacy code and to draft specs and test cases faster. Claude Certified Developer - Foundations, Claude Certified Associate - Foundations and Microsoft Certified: Azure AI Engineer Associate.
+COBOL Developer with 3+ years at DXC Technology Vietnam building and maintaining life insurance core systems on IBM i (AS/400) with DXC SMART/400, LifeAsia, Business Object (BO) and DB2, for BIDV MetLife Vietnam and NN Life Japan. Worked across the full SDLC, from design and coding through unit testing, UAT support and deployment. I use Claude Code and Microsoft Copilot to analyze legacy code and to draft specs and test cases faster. Claude Certified Developer - Foundations, Claude Certified Associate - Foundations and Microsoft Certified: Azure AI Engineer Associate.
 
 ---
 
@@ -23,7 +23,6 @@ COBOL Developer with 4 years at DXC Technology Vietnam building and maintaining 
 | **Engineering** | Full SDLC, unit test design & execution, UAT support, debugging & troubleshooting |
 | **AI & Cloud** | Claude Code, Microsoft Copilot, Azure AI services |
 | **Also** | Python, JavaScript, React, HTML/CSS, REST APIs, Git, English (technical reading & writing) |
-| **Ways of working** | Clear communication with business users, teamwork in 15–40 person teams, adapting to changing requirements, calm under deadline pressure |
 
 ---
 
@@ -33,7 +32,7 @@ COBOL Developer with 4 years at DXC Technology Vietnam building and maintaining 
 *04/2023 – Present · Ho Chi Minh City*
 
 **NN Life Japan: Life/J core insurance system** · *08/2023 – Present · team of 39*
-NN Life is a major life insurer in Japan. Its core business system (Life/J) runs on DXC SMART/400, alongside .NET, ETL, Java and TIBCO ESB integrations.
+Life/J, the core system of a major life insurer in Japan, runs on DXC SMART/400, linked to .NET, Java and TIBCO ESB.
 - Independently analyzed **client software specifications (SSD)**, proposed optimal solutions and delivery estimates.
 - Proficient in designing and modifying **online screens and batch processing** for the Life/J system.
 - Developed and enhanced **COBOL programs and BO modules** for policy administration on SMART/400 and DB2.
@@ -46,8 +45,13 @@ Development of new life insurance products on DXC SMART/400 for BIDV MetLife.
 - Supported UAT for **new life insurance products**, triaging and fixing defects together with business users.
 - Explained root causes and fixes to non-technical stakeholders, helping close UAT on schedule.
 
-**DXC COBOL Fresher Training Program** · *10/2022 – 01/2023*
-- Intensive training in COBOL, IBM i (AS/400), DB2 and the SMART/400 framework.
+---
+
+## Ways of working
+
+- **Independent analysis:** break down client specifications, propose solutions and estimate effort.
+- **Clear communication:** explain root causes and fixes to business users in non-technical terms.
+- **Teamwork and adaptability:** worked in teams of 17 and 39, adapting to changing requirements.
 
 ---
 
