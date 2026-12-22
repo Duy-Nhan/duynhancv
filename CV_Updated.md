@@ -8,7 +8,7 @@ Ho Chi Minh City, Vietnam · +84 854 664 885 · nhduynhan@gmail.com · [LinkedIn
 
 ## Summary
 
-COBOL Developer with 4 years at DXC Technology Vietnam building and maintaining life insurance core systems on IBM i (AS/400) with DXC SMART/400, LifeAsia, Business Object (BO) and DB2, for BIDV MetLife Vietnam and NN Life Japan. Worked across the full SDLC, from design and coding through unit testing, UAT support and deployment. I use Claude Code and Microsoft Copilot to analyze legacy code and to draft specs and test cases faster. Microsoft Certified: Azure AI Engineer Associate.
+COBOL Developer with 4 years at DXC Technology Vietnam building and maintaining life insurance core systems on IBM i (AS/400) with DXC SMART/400, LifeAsia, Business Object (BO) and DB2, for BIDV MetLife Vietnam and NN Life Japan. Worked across the full SDLC, from design and coding through unit testing, UAT support and deployment. I use Claude Code and Microsoft Copilot to analyze legacy code and to draft specs and test cases faster. Claude Certified Developer - Foundations, Claude Certified Associate - Foundations and Microsoft Certified: Azure AI Engineer Associate.
 
 ---
 
@@ -23,6 +23,7 @@ COBOL Developer with 4 years at DXC Technology Vietnam building and maintaining 
 | **Engineering** | Full SDLC, unit test design & execution, UAT support, debugging & troubleshooting |
 | **AI & Cloud** | Claude Code, Microsoft Copilot, Azure AI services |
 | **Also** | Python, JavaScript, React, HTML/CSS, REST APIs, Git, English (technical reading & writing) |
+| **Ways of working** | Clear communication with business users, teamwork in 15–40 person teams, adapting to changing requirements, calm under deadline pressure |
 
 ---
 
@@ -33,6 +34,7 @@ COBOL Developer with 4 years at DXC Technology Vietnam building and maintaining 
 
 **NN Life Japan: Life/J core insurance system** · *08/2023 – Present · team of 39*
 NN Life is a major life insurer in Japan. Its core business system (Life/J) runs on DXC SMART/400, alongside .NET, ETL, Java and TIBCO ESB integrations.
+- Independently analyzed **client software specifications (SSD)**, proposed optimal solutions and delivery estimates.
 - Developed and enhanced **COBOL programs and BO modules** for policy administration on SMART/400 and DB2.
 - Designed and executed **unit test cases**, reducing defects found in SIT/UAT by **30%**.
 - Troubleshot and resolved **SIT/production issues** in existing COBOL programs within agreed timelines.
@@ -50,7 +52,9 @@ Development of new life insurance products on DXC SMART/400 for BIDV MetLife.
 
 ## Certifications
 
-- **Microsoft Certified: Azure AI Engineer Associate**, Microsoft · [Certificate (PDF)](site/assets/certificates/azure-ai-engineer-associate.pdf) · [Verify](https://learn.microsoft.com/api/credentials/share/en-us/NguyenHuynhDuyNhan-9143/BE484544AC21242?sharingId=DA191382962EBA37)
+- **Claude Certified Developer - Foundations**, Anthropic · Nov 2026 · [Certificate (PDF)](site/assets/certificates/claude-certified-developer-foundations.pdf) · [Verify](https://www.credly.com/badges/b6d30f89-1173-4378-b452-b28839b3ad54/public_url)
+- **Claude Certified Associate - Foundations**, Anthropic · Nov 2026 · [Certificate (PDF)](site/assets/certificates/claude-certified-associate-foundations.pdf) · [Verify](https://www.credly.com/badges/7176b176-68f8-4e6a-bf97-e95f84f21bef/public_url)
+- **Microsoft Certified: Azure AI Engineer Associate**, Microsoft · Jun 2025 · [Certificate (PDF)](site/assets/certificates/azure-ai-engineer-associate.pdf) · [Verify](https://learn.microsoft.com/api/credentials/share/en-us/NguyenHuynhDuyNhan-9143/BE484544AC21242?sharingId=DA191382962EBA37)
 
 ---
 

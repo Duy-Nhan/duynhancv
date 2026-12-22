@@ -15,8 +15,7 @@ site/                 # Thư mục được deploy bởi GitHub Actions
   styles.css          # Design tokens, light/dark, responsive, @media print
   script.js           # Theme toggle, menu mobile, active nav, nút in, năm ở footer
   favicon.svg, sitemap.xml   # không có robots.txt: site là project page /duynhancv/, crawler chỉ đọc robots ở gốc domain
-  assets/avatar.jpg                                     # ảnh chân dung 3x4 (600x800), chủ dự án tự thêm
-  assets/certificates/azure-ai-engineer-associate.pdf   # chủ dự án tự thêm file
+  assets/certificates/*.pdf   # chứng chỉ Azure AI Engineer, Claude Certified Developer, Claude Certified Associate
 ```
 
 ## Quy tắc nội dung (quan trọng)
@@ -25,13 +24,13 @@ site/                 # Thư mục được deploy bởi GitHub Actions
 - **Không được đưa vào**: ILE COBOL, eCOBOL, COBOL II/COBOLII (chủ dự án đã yêu cầu bỏ), ngày sinh, xếp loại tốt nghiệp, MS Office, tính từ tự khen.
 - **Bảo mật khách hàng**: không đưa code, tên chương trình, dữ liệu hay tài liệu nội bộ của DXC, NN Life hoặc BIDV MetLife.
 - **Đồng bộ**: khi sửa nội dung thì sửa cả `CV_Updated.md` và `site/index.html` (gồm `<meta description/keywords>`, JSON-LD `knowsAbout`, phần hero và phần About).
-- **Cách viết**: ngắn gọn, bám theo JD. Bullet theo công thức *Động từ + việc làm + kết quả có số*, mỗi dự án tối đa 4 bullet.
+- **Cách viết**: ngắn gọn, bám theo JD. Bullet theo công thức *Động từ + việc làm + kết quả có số*, mỗi dự án tối đa 4 bullet (riêng NN Life Japan có 5, chủ dự án đã duyệt). SSD = Software Specifications Document.
 
 ## Dữ kiện chính
 - DXC Technology Vietnam, COBOL Developer, 04/2023 – nay. Fresher training 10/2022 – 01/2023. Tổng cộng khoảng 4 năm.
 - Dự án NN Life Japan, hệ thống Life/J: 08/2023 – nay, team 39 người. Coding, thiết kế và thực hiện unit test.
 - Dự án BIDV MetLife Vietnam, sản phẩm bảo hiểm mới: 04/2023 – 08/2023, team 17 người. Support UAT.
-- Chứng chỉ: Microsoft Certified: Azure AI Engineer Associate (AI-102).
+- Chứng chỉ: Claude Certified Developer - Foundations (cấp 16/11/2026, hết hạn 16/11/2027); Claude Certified Associate - Foundations (cấp 25/11/2026, hết hạn 25/11/2027); Microsoft Certified: Azure AI Engineer Associate (AI-102, cấp 30/06/2025, hết hạn 01/07/2027).
 - Học vấn: HCMUT, B.Eng. Electrical Engineering, 2018 – 2022.
 - Liên hệ: nhduynhan@gmail.com · +84 854 664 885 · Ho Chi Minh City.
 
@@ -46,8 +45,8 @@ site/                 # Thư mục được deploy bởi GitHub Actions
 - **Thêm section mới**: `<section id="..." class="section">` + `<h2><span class="num">NN</span>Title</h2>`, đánh lại số thứ tự 01–07, rồi thêm link vào `#navLinks` (active nav tự chạy nhờ IntersectionObserver).
 - **Skills**: chip `chip--key` (màu xanh) dành cho kỹ năng khớp với JD; chip thường cho các kỹ năng còn lại.
 - **Responsive**: mobile-first, gutter 16px. Breakpoint 640px cho grid; dưới 720px menu chuyển sang dạng thu gọn. Không được có thanh cuộn ngang.
-- **Print** (`@media print` cuối `styles.css`): nút "Download CV" gọi `window.print()`. Khi thêm phần tử chỉ để trang trí, nhớ ẩn nó trong print. Class `.print-only` chỉ hiện khi in. Bản in cần gọn trong 1–2 trang A4. Khối mới trong print phải có `break-inside: avoid`. Không dùng grid/flex cho danh sách nhiều dòng khi in, vì trình duyệt sẽ cắt ngang chữ ở chỗ chuyển trang.
-- **Hero**: `.hero__top` là grid gồm cột ảnh 3:4 (`.hero__photo`, rộng 96px trên mobile và 150px từ 640px) và cột tên + giới thiệu (`.hero__intro`). Nếu không có `avatar.jpg`, ảnh bị `onerror` xóa và khung `.hero__photo-empty` hiện ra; khung này ẩn khi in.
+- **Print** (`@media print` cuối `styles.css`): nút "Download CV" gọi `window.print()`. Khi thêm phần tử chỉ để trang trí, nhớ ẩn nó trong print. Class `.print-only` chỉ hiện khi in. Bản in phải gọn trong **đúng 1 trang A4** (chỉ còn dư khoảng 1 dòng, nên thêm nội dung thì phải xuất PDF kiểm tra lại). Khi in ẩn các phần lặp: câu pitch ở hero, section AI, Contact, tag dự án, link Certificate (PDF), số thứ tự section. Giữ `@page { margin: 0 }` để trình duyệt không in ngày giờ/tiêu đề/URL; lề trang nằm ở padding của `.wrap` với `box-decoration-break: clone`. Khối mới trong print phải có `break-inside: avoid`. Không dùng grid/flex cho danh sách nhiều dòng khi in, vì trình duyệt sẽ cắt ngang chữ ở chỗ chuyển trang.
+- **Hero**: không dùng ảnh chân dung (chủ dự án đã yêu cầu bỏ), chỉ có chữ.
 - `localStorage` chỉ dùng để nhớ theme, luôn bọc trong try/catch.
 - Mỗi lần deploy nội dung mới, cập nhật `<lastmod>` trong `sitemap.xml`.
 

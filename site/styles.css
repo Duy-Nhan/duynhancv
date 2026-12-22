@@ -152,22 +152,6 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
 }
 .dot { width: 8px; height: 8px; border-radius: 50%; background: var(--ok); box-shadow: 0 0 0 3px color-mix(in srgb, var(--ok) 25%, transparent); }
 
-.hero__top { display: grid; grid-template-columns: 96px 1fr; gap: 16px; align-items: start; }
-.hero__intro { min-width: 0; }
-.hero__photo {
-  position: relative; margin: 0; aspect-ratio: 3 / 4; overflow: hidden;
-  border-radius: var(--radius); background: var(--chip); border: 1px solid var(--border);
-}
-.hero__photo img { position: absolute; inset: 0; z-index: 1; width: 100%; height: 100%; object-fit: cover; }
-.hero__photo-empty {
-  position: absolute; inset: 0; display: grid; place-content: center; justify-items: center; gap: 4px;
-  border: 1px dashed var(--subtle); border-radius: inherit; color: var(--subtle); font: 500 12px var(--font-mono);
-}
-.hero__photo-empty .i { width: 28px; height: 28px; }
-@media (min-width: 640px) {
-  .hero__top { grid-template-columns: 150px 1fr; gap: 28px; }
-}
-
 .hero h1 { font-size: clamp(26px, 6vw, 44px); font-weight: 700; letter-spacing: -0.03em; }
 .hero__role { margin: 8px 0 16px; font: 500 15px var(--font-mono); color: var(--accent-strong); }
 .hero__pitch { font-size: 18px; color: var(--muted); max-width: 60ch; }
@@ -256,6 +240,7 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
 
 /* Certification */
 .cert { display: flex; gap: 16px; padding: 20px; background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); box-shadow: var(--shadow); }
+.cert + .cert { margin-top: 12px; }
 .cert__icon { width: 40px; height: 40px; padding: 8px; border-radius: 10px; background: var(--accent-soft); color: var(--accent); }
 .cert__body { min-width: 0; }
 .cert h3 { font-size: 16px; font-weight: 600; }
@@ -286,63 +271,68 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
   *, *::before, *::after { animation: none !important; transition: none !important; }
 }
 
-/* ---------- Print: "Download CV" saves this page as a clean PDF ---------- */
+/* ---------- Print: "Download CV" saves this page as a one-page A4 PDF ---------- */
 @media print {
-  @page { size: A4; margin: 14mm 14mm; }
-  :root, :root[data-theme="dark"] {
+  /* Zero page margin leaves the browser no room for its date/title/URL header and footer;
+     the cloned padding on .wrap provides the page margin instead */
+  @page { size: A4; margin: 0; }
+  :root, :root:not([data-theme="light"]), :root[data-theme="dark"] {
     --bg: #fff; --surface: #fff; --text: #111; --muted: #333; --subtle: #555;
     --border: #ccc; --chip: #fff; --accent: #1d4ed8; --accent-strong: #1d4ed8; --accent-soft: #fff;
     --shadow: none; color-scheme: light;
   }
-  body { font-size: 10.5pt; line-height: 1.45; }
-  .nav, .skip, .cta, .badge, .term, .stats, #ai .cards, .contact .lead, .footer { display: none !important; }
+
+  /* Screen-only parts */
+  .nav, .skip, .cta, .badge, .stats, .term, .footer { display: none !important; }
+  /* Repeated elsewhere on the page: pitch = About, AI = NN Life bullet + Skills, Contact = header */
+  .hero__pitch, #ai, #contact, .project .tags, .cert__links a:first-child { display: none !important; }
+  /* Decoration; section numbers would skip because some sections are hidden */
+  .num, .cert__icon, .cert__links .i, .edu .i, .timeline::before, .project::before { display: none !important; }
   .print-only { display: inline-flex !important; }
-  .wrap { max-width: none; padding: 0; }
-  .hero { padding: 0 0 8px; }
-  .hero__top { grid-template-columns: 30mm 1fr; gap: 6mm; }
-  .hero__photo { border-radius: 4px; }
-  .hero__photo:not(:has(img)) { display: none; }
-  .hero__top:not(:has(img)) { grid-template-columns: 1fr; }
-  .hero h1 { font-size: 22pt; }
-  .hero__pitch { font-size: 11pt; }
-  .meta { margin: 8px 0 0; }
-  .section { padding: 10px 0; }
-  .section h2 { font-size: 13pt; margin-bottom: 8px; }
-  .chip, .tags li { border: 1px solid #ccc; padding: 1px 6px; font-size: 9pt; }
-  .skill { grid-template-columns: 120px 1fr; }
-  .skills { gap: 6px; }
-  .timeline { padding-left: 0; }
-  .timeline::before, .project::before { display: none; }
-  .project { padding: 6px 0; border: 0; margin: 0; break-inside: avoid; }
-  .bullets li { font-size: 10pt; }
-  .cert { padding: 0; border: 0; }
-  /* Grid/flex rows straddling a page get sliced mid-text, so print the list as flowing inline blocks */
-  .contact__list { display: block; }
-  .contact__list li { display: inline-block; width: 49%; vertical-align: top; }
-  .contact__list a { display: inline-flex; padding: 4px 0; border: 0; }
+
+  body { font-size: 9.5pt; line-height: 1.42; }
   a { color: #111; }
-
-  /* Page-break control: move small blocks whole, keep headings with their content */
-  .contact, .cert, .edu, .skill, .meta, .bullets li, .hero__top { break-inside: avoid; page-break-inside: avoid; }
-  .section h2, .role__head, .project__head { break-after: avoid; page-break-after: avoid; }
   p, li { orphans: 3; widows: 3; }
+  .wrap { max-width: none; padding: 11mm 13mm; -webkit-box-decoration-break: clone; box-decoration-break: clone; }
 
-  /* Compact sizing so the CV fits on 2 A4 pages */
-  .hero__top { grid-template-columns: 26mm 1fr; gap: 5mm; }
-  .hero__role { margin: 4px 0 6px; font-size: 9.5pt; }
-  .hero__pitch, .section > p, .lead { font-size: 10pt; margin-bottom: 6px; }
-  .meta { font-size: 9.5pt; gap: 4px 16px; }
-  .section { padding: 8px 0; }
-  .section h2 { margin-bottom: 6px; }
-  .chips { gap: 4px; }
-  .chip, .tags li { padding: 0 5px; font-size: 8.5pt; }
+  .hero { padding: 0 0 7px; }
+  .hero h1 { font-size: 21pt; }
+  .hero__role { margin: 3px 0 5px; font-size: 10pt; }
+  .meta { margin: 0; gap: 3px 16px; font-size: 9pt; }
+  .meta .i { width: 12px; height: 12px; }
+
+  .section { padding: 6px 0; }
+  .section h2 { margin-bottom: 5px; font-size: 12pt; color: var(--accent); }
+  .section > p { margin-bottom: 4px; }
+  .role__head h3, .project__head h4, .cert h3, .edu h3 { font-size: 10.5pt; }
+
+  .skills { gap: 3px; }
+  .skill { grid-template-columns: 125px 1fr; }
   .skill h3 { font-size: 8.5pt; }
-  .skills { gap: 4px; }
-  .role__head { margin-bottom: 4px; }
-  .role__head h3, .project__head h4, .cert h3, .edu h3 { font-size: 11pt; }
+  .chips { gap: 4px; }
+  .chip { padding: 0 5px; border: 1px solid #ccc; font-size: 8.5pt; }
+
+  .role__head { margin-bottom: 2px; }
+  .role__head > div { display: flex; align-items: baseline; gap: 10px; }
+  .role__org { margin: 0; }
   .role__date, .project__date { font-size: 8.5pt; }
+  .timeline { padding-left: 0; }
+  .project { padding: 3px 0; margin: 0; border: 0; }
   .project__head { margin-bottom: 2px; }
-  .project__ctx, .cert p, .edu p, .tools { font-size: 9.5pt; margin-bottom: 4px; }
-  .bullets { gap: 2px; margin-bottom: 6px; }
-  .contact__list a { font-size: 10pt; padding: 2px 0; }
+  .project__ctx { margin-bottom: 2px; font-size: 9pt; }
+  .bullets { gap: 2px; margin: 2px 0 3px; }
+  .bullets li { padding-left: 14px; font-size: 9.5pt; }
+
+  /* One line per certificate and degree */
+  .cert { padding: 0; border: 0; }
+  .cert + .cert { margin-top: 3px; }
+  .cert__body { display: flex; flex: 1; align-items: baseline; gap: 10px; }
+  .cert p, .edu p { margin: 0; font-size: 9pt; }
+  .cert__links { margin-left: auto; }
+  .cert__links a { font-size: 9pt; color: var(--accent); }
+  .edu > div { display: flex; flex: 1; align-items: baseline; justify-content: space-between; }
+
+  /* If the content ever grows past one page: move small blocks whole, keep headings with their content */
+  .project, .cert, .edu, .skill, .meta, .bullets li { break-inside: avoid; page-break-inside: avoid; }
+  .section h2, .role__head, .project__head { break-after: avoid; page-break-after: avoid; }
 }

@@ -8,8 +8,7 @@ Website nằm trong thư mục `site/`. Nội dung lấy từ `CV_Updated.md`, n
 
 | Mục | Nằm ở đâu |
 | --- | --- |
-| Ảnh 3×4 | `site/assets/avatar.jpg` (tỉ lệ 3:4, 600×800px) |
-| Chứng chỉ PDF | `site/assets/certificates/azure-ai-engineer-associate.pdf` |
+| Chứng chỉ PDF | `site/assets/certificates/` (Azure AI Engineer, Claude Certified Developer, Claude Certified Associate) |
 | Link "Verify on Microsoft Learn" | Link chia sẻ credential cá nhân trên Microsoft Learn (đã gắn trong `index.html`) |
 
 GitHub Actions sẽ tự chặn deploy nếu trong `site/` còn placeholder. Muốn kiểm tra trước trên máy thì chạy:
@@ -34,7 +33,7 @@ Thứ tự các phần được sắp theo cách recruiter đọc lướt (thư�
 
 **Cách viết**
 - Mỗi bullet theo công thức **Động từ mạnh + việc đã làm + kết quả có số** (Developed / Designed / Resolved / Reduced...).
-- Mỗi dự án tối đa 4 bullet, mỗi bullet một dòng.
+- Mỗi dự án tối đa 4 bullet (riêng NN Life Japan có 5), mỗi bullet một dòng.
 - Không dùng tính từ tự khen ("hard-working", "friendly"). Để thành tựu tự chứng minh.
 
 **Những gì đã bỏ khỏi CV cũ và lý do**
@@ -59,9 +58,7 @@ Thứ tự các phần được sắp theo cách recruiter đọc lướt (thư�
 | Icon | SVG inline (kiểu Lucide), không cần thư viện | Tải nhanh, sắc nét, đổi màu theo theme |
 | Điểm nhấn | Đoạn code COBOL `PROGRAM-ID. NHAN-CV.` kiểu màn hình terminal | Tạo cá tính, recruiter dễ nhớ |
 | Responsive | Mobile-first; menu thu gọn khi màn hình dưới 720px; skills/cards chuyển thành nhiều cột từ 640px | Hiển thị tốt trên điện thoại, tablet và desktop |
-| In / PDF | Nút **Download CV** → hộp thoại in → chọn "Save as PDF" | Bản in trắng đen, gọn 1–2 trang A4, đã ẩn menu và nút bấm |
-
-**Ảnh chân dung 3×4**: nằm ở góc trên bên trái phần hero, tên và lời giới thiệu ở ngay bên phải. Chép ảnh vào `site/assets/avatar.jpg` (tỉ lệ 3:4, nên dùng 600×800px, nền trơn, dung lượng dưới 200KB). Khi chưa có ảnh, website hiện một khung nét đứt ghi "3×4", và khung này tự ẩn khi in.
+| In / PDF | Nút **Download CV** → hộp thoại in → chọn "Save as PDF" | Bản in trắng đen, gọn trong 1 trang A4, đã ẩn menu, nút bấm và các phần lặp nội dung |
 
 ---
 

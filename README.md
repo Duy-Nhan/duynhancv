@@ -11,7 +11,7 @@ Plain HTML, CSS and JavaScript, with no framework and no build step. Hosted on G
 ```
 site/                    # the published website
   index.html, styles.css, script.js
-  assets/                # portrait photo, certificate PDF
+  assets/                # certificate PDF
 CV_Updated.md            # CV content (source for the site)
 .github/workflows/       # deploy pipeline
 ```
