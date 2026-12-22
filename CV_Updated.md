@@ -35,6 +35,7 @@ COBOL Developer with 4 years at DXC Technology Vietnam building and maintaining 
 **NN Life Japan: Life/J core insurance system** · *08/2023 – Present · team of 39*
 NN Life is a major life insurer in Japan. Its core business system (Life/J) runs on DXC SMART/400, alongside .NET, ETL, Java and TIBCO ESB integrations.
 - Independently analyzed **client software specifications (SSD)**, proposed optimal solutions and delivery estimates.
+- Proficient in designing and modifying **online screens and batch processing** for the Life/J system.
 - Developed and enhanced **COBOL programs and BO modules** for policy administration on SMART/400 and DB2.
 - Designed and executed **unit test cases**, reducing defects found in SIT/UAT by **30%**.
 - Troubleshot and resolved **SIT/production issues** in existing COBOL programs within agreed timelines.

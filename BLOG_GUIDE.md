@@ -33,7 +33,7 @@ Thứ tự các phần được sắp theo cách recruiter đọc lướt (thư�
 
 **Cách viết**
 - Mỗi bullet theo công thức **Động từ mạnh + việc đã làm + kết quả có số** (Developed / Designed / Resolved / Reduced...).
-- Mỗi dự án tối đa 4 bullet (riêng NN Life Japan có 5), mỗi bullet một dòng.
+- Mỗi dự án tối đa 4 bullet (riêng NN Life Japan có 6), mỗi bullet một dòng.
 - Không dùng tính từ tự khen ("hard-working", "friendly"). Để thành tựu tự chứng minh.
 
 **Những gì đã bỏ khỏi CV cũ và lý do**

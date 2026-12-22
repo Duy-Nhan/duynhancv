@@ -24,7 +24,7 @@ site/                 # Thư mục được deploy bởi GitHub Actions
 - **Không được đưa vào**: ILE COBOL, eCOBOL, COBOL II/COBOLII (chủ dự án đã yêu cầu bỏ), ngày sinh, xếp loại tốt nghiệp, MS Office, tính từ tự khen.
 - **Bảo mật khách hàng**: không đưa code, tên chương trình, dữ liệu hay tài liệu nội bộ của DXC, NN Life hoặc BIDV MetLife.
 - **Đồng bộ**: khi sửa nội dung thì sửa cả `CV_Updated.md` và `site/index.html` (gồm `<meta description/keywords>`, JSON-LD `knowsAbout`, phần hero và phần About).
-- **Cách viết**: ngắn gọn, bám theo JD. Bullet theo công thức *Động từ + việc làm + kết quả có số*, mỗi dự án tối đa 4 bullet (riêng NN Life Japan có 5, chủ dự án đã duyệt). SSD = Software Specifications Document.
+- **Cách viết**: ngắn gọn, bám theo JD. Bullet theo công thức *Động từ + việc làm + kết quả có số*, mỗi dự án tối đa 4 bullet (riêng NN Life Japan có 6, chủ dự án đã duyệt, gồm cả câu "Proficient in designing and modifying online screens and batch processing"). SSD = Software Specifications Document.
 
 ## Dữ kiện chính
 - DXC Technology Vietnam, COBOL Developer, 04/2023 – nay. Fresher training 10/2022 – 01/2023. Tổng cộng khoảng 4 năm.
@@ -45,7 +45,7 @@ site/                 # Thư mục được deploy bởi GitHub Actions
 - **Thêm section mới**: `<section id="..." class="section">` + `<h2><span class="num">NN</span>Title</h2>`, đánh lại số thứ tự 01–07, rồi thêm link vào `#navLinks` (active nav tự chạy nhờ IntersectionObserver).
 - **Skills**: chip `chip--key` (màu xanh) dành cho kỹ năng khớp với JD; chip thường cho các kỹ năng còn lại.
 - **Responsive**: mobile-first, gutter 16px. Breakpoint 640px cho grid; dưới 720px menu chuyển sang dạng thu gọn. Không được có thanh cuộn ngang.
-- **Print** (`@media print` cuối `styles.css`): nút "Download CV" gọi `window.print()`. Khi thêm phần tử chỉ để trang trí, nhớ ẩn nó trong print. Class `.print-only` chỉ hiện khi in. Bản in phải gọn trong **đúng 1 trang A4** (chỉ còn dư khoảng 1 dòng, nên thêm nội dung thì phải xuất PDF kiểm tra lại). Khi in ẩn các phần lặp: câu pitch ở hero, section AI, Contact, tag dự án, link Certificate (PDF), số thứ tự section. Giữ `@page { margin: 0 }` để trình duyệt không in ngày giờ/tiêu đề/URL; lề trang nằm ở padding của `.wrap` với `box-decoration-break: clone`. Khối mới trong print phải có `break-inside: avoid`. Không dùng grid/flex cho danh sách nhiều dòng khi in, vì trình duyệt sẽ cắt ngang chữ ở chỗ chuyển trang.
+- **Print** (`@media print` cuối `styles.css`): nút "Download CV" gọi `window.print()`. Khi thêm phần tử chỉ để trang trí, nhớ ẩn nó trong print. Class `.print-only` chỉ hiện khi in. Bản in phải gọn trong **đúng 1 trang A4** (còn dư chưa tới 1 dòng, nên thêm nội dung thì phải xuất PDF kiểm tra lại). Khi in ẩn các phần lặp: câu pitch ở hero, section AI, Contact, tag dự án, link Certificate (PDF), số thứ tự section. Giữ `@page { margin: 0 }` để trình duyệt không in ngày giờ/tiêu đề/URL; lề trang nằm ở padding của `.wrap` với `box-decoration-break: clone`. Khối mới trong print phải có `break-inside: avoid`. Không dùng grid/flex cho danh sách nhiều dòng khi in, vì trình duyệt sẽ cắt ngang chữ ở chỗ chuyển trang.
 - **Hero**: không dùng ảnh chân dung (chủ dự án đã yêu cầu bỏ), chỉ có chữ.
 - `localStorage` chỉ dùng để nhớ theme, luôn bọc trong try/catch.
 - Mỗi lần deploy nội dung mới, cập nhật `<lastmod>` trong `sitemap.xml`.
